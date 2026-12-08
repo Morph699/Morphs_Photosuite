@@ -1,4 +1,4 @@
-<img width="896" height="1200" alt="image" src="https://github.com/user-attachments/assets/0f27a556-fcd1-4c79-892b-9eea158d2038" />
+<img width="896" height="1200" alt="image" src="https://github.com/user-attachments/assets/fdf37ee7-d744-43df-bb94-cbc3d2b50c6d" />
 
 Morphs PhotoSuite
 Unified 4-in-1 Local Media Management & Privacy Workstation
